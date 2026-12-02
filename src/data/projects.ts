@@ -16,6 +16,7 @@ export interface Project {
   challenge: string;
   github?: string;
   demo?: string;
+  demoLabel?: string; // Demo-painikkeen teksti (oletus "Demo").
   steam?: string;
   document?: string;
   featured: boolean; // false piilottaa kortin kokonaan.
@@ -56,6 +57,22 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    // Unity-versio: D:\CRIMSONYEYS\POEM (yksityinen repo). Alkuperäinen UE-versio 2022: D:\POEM\projekti-opinnot-4.
+    title: "Path Of Elven Mage (POEM)",
+    category: "Unity 6 / Action Platformer Combat & Parkour",
+    area: "Game Development",
+    role: "Gameplay & Systems Programmer",
+    description: "A third-person action platformer where the elven mage Erreth fights with a sword and a staff at the same time. It is a Unity 6 rebuild of my 2022 Unreal Engine student game. The new version focuses on a data-driven combat system and a parkour movement system, covered by more than 700 automated tests.",
+    technologies: ["Unity 6", "C#", "URP", "Input System", "Cinemachine", "UI Toolkit", "Unity Test Framework"],
+    image: "./images/projects/poem-combat-parkour.webp",
+    imageAlt: "Looping gameplay clip from Path Of Elven Mage showing platforming across forest islands, sword and spell combat against enemies and a boss fight",
+    systems: ["Data-driven combo system with press-time windows and cancel windows", "Sword and staff stances, spells, mana and stamina resources", "Guard, parry, perfect dodge and counter attacks", "Aerial combos, air dash and juggle rules", "Ledge hang, wall run, slide and charged jump traversal", "Enemy AI with telegraphs, shield enemy and miniboss", "Checkpoints, level progression and saved progress", "435 EditMode + 294 PlayMode tests and a bot that plays the level route"],
+    challenge: "Combat, abilities and traversal all want to control the same character. A central state coordinator answers every action request from one permission table, and only the active movement driver may move the character, which an automated test enforces. A virtual-input bot then plays the whole level route in every build to catch regressions.",
+    demo: "https://www.youtube.com/watch?v=oqzDVu1R1xI", // Alkuperäisen UE-version demotraileri (2022).
+    demoLabel: "Original 2022 UE trailer",
+    featured: true,
+  },
+  {
     // KAMK kevät 2023 tiimiprojekti (Q:\UNREAL ENGINE PROJEKTIT\tiimi1\BattlegroundVRGame), repo on koulun GitLabissa.
     title: "Dystopic Creature Shooter VR",
     category: "Unreal Engine 5 / Multiplayer VR Shooter",
@@ -68,6 +85,7 @@ export const projects: Project[] = [
     systems: ["VR pawn with hand animation, teleport and smooth locomotion", "Hand-snap grab component and two-handed weapons", "Magazine, ammo and reload system", "Force-pull (\"Jedi pull\") weapon pickup", "Score, win and loss conditions", "VR and PC menu, options and settings save system", "Multicast weapon attach and animation events", "Steam session join map and VR/PC IK rigs"],
     challenge: "VR and PC players had to share one multiplayer session. VR hand and weapon motion is local to each headset, so weapon attachment and animation changes are sent as multicast events, while separate VR and PC pawns share the same game mode, score logic and menus.",
     demo: "https://www.youtube.com/watch?v=_mIR9sOxiI8",
+    demoLabel: "Gameplay video",
     featured: true,
   },
   {
