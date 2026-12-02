@@ -124,6 +124,21 @@ summary::-webkit-details-marker { display: none; }
 .case-study ul { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 20px; margin: 0 0 22px; padding-left: 17px; }
 .project-links { display: flex; gap: 18px; margin-top: 17px; }
 .project-links a { display: inline-flex; align-items: center; gap: 6px; color: var(--accent); font-size: .74rem; font-weight: 800; }
+/* Kompaktit projektikortit (projektit ilman highlight-merkintää). */
+.more-projects-title { margin: 76px 0 26px; color: var(--muted); font: 600 .76rem/1.3 var(--mono); letter-spacing: .14em; text-transform: uppercase; }
+.projects-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; align-items: start; }
+.project-card.compact { grid-template-columns: 1fr; border-radius: 14px; box-shadow: none; }
+.project-card.compact .project-visual { min-height: 0; aspect-ratio: 16 / 10; }
+.project-card.compact .project-visual img { padding: 8px; }
+.project-card.compact .project-content { padding: 26px 24px 28px; }
+.project-card.compact .project-category { margin-bottom: 10px; font-size: .64rem; }
+.project-card.compact h3 { margin-bottom: 6px; font-size: 1.3rem; }
+.project-card.compact .project-role { font-size: .78rem; }
+.project-card.compact .project-content > p:not([class]) { font-size: .84rem; line-height: 1.7; }
+.project-card.compact .tag-list { gap: 6px; margin: 18px 0; }
+.project-card.compact .tag-list li { padding: 5px 7px; font-size: .62rem; }
+.project-card.compact .case-study ul { grid-template-columns: 1fr; }
+.project-card.compact .project-links { flex-wrap: wrap; gap: 8px 16px; }
 .principle-grid { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .principle-grid article { position: relative; min-height: 280px; padding: 30px; border-right: 1px solid var(--line); background: rgba(10, 27, 36, .55); }
 .principle-grid article:last-child { border: 0; }
@@ -136,6 +151,8 @@ summary::-webkit-details-marker { display: none; }
 .skill-card ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
 .skill-card li { color: #c1d0d5; font-size: .82rem; }
 .skill-card li:not(:last-child)::after { content: " /"; color: #37525d; }
+@media (min-width: 1001px) { .skill-card:last-child:nth-child(3n + 1) { grid-column: 1 / -1; } }
+@media (min-width: 561px) and (max-width: 1000px) { .skill-card:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 .thesis-card { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 34px; align-items: center; padding: 48px; border: 1px solid rgba(75, 215, 232, .22); border-radius: var(--radius); background: linear-gradient(120deg, rgba(13, 40, 50, .8), rgba(9, 24, 34, .68)); }
 .thesis-icon { display: grid; width: 70px; aspect-ratio: 1; place-items: center; border: 1px solid var(--line); border-radius: 14px; color: var(--accent); }
 .thesis-card h2 { max-width: 720px; margin-bottom: 15px; font-size: clamp(1.6rem, 3vw, 2.5rem); }
@@ -182,6 +199,7 @@ footer { border-top: 1px solid var(--line); }
   .principle-grid article:nth-child(2) { border-right: 0; }
   .principle-grid article:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
   .skills-grid { grid-template-columns: 1fr 1fr; }
+  .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 800px) {
@@ -225,7 +243,8 @@ footer { border-top: 1px solid var(--line); }
   .button-row .button { flex: 1 1 140px; }
   .hero-console { display: none; }
   .tech-strip .container { padding-block: 15px; }
-  .specialty-grid, .skills-grid { grid-template-columns: 1fr; }
+  .specialty-grid, .skills-grid, .projects-grid { grid-template-columns: 1fr; }
+  .more-projects-title { margin-top: 56px; }
   .project-content { padding: 30px 23px; }
   .project-filter-list { gap: 7px; }
   .project-filter-list button { padding: 8px 10px; }

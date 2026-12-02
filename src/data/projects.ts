@@ -18,7 +18,8 @@ export interface Project {
   demo?: string;
   steam?: string;
   document?: string;
-  featured: boolean;
+  featured: boolean; // false piilottaa kortin kokonaan.
+  highlight?: boolean; // true = iso nostokortti Projects-osion alussa (suositus 3-4 kpl).
 }
 
 export const projects: Project[] = [
@@ -37,9 +38,10 @@ export const projects: Project[] = [
     // demo: "https://LINKKI-DEMOON", // Esim. Steam-, itch.io- tai videolinkki.
     steam: "https://store.steampowered.com/app/2507690/Thalassophobia/", // Julkinen Steam Store -sivu.
     featured: true, // false piilottaa kortin Projects-osiosta.
+    highlight: true,
   },
   {
-    // UE 5.8 -projektin nykyinen portfolioesittely. Päivitä GitHub-linkki vasta, kun projektille on oma julkinen repository.
+    // UE 5.8 GASP -parkour-projekti (julkinen repo: ParkourProject_UE5.8).
     title: "GASP Parkour Movement Showcase",
     category: "Unreal Engine 5.8 / Character Movement",
     area: "Game Development",
@@ -93,6 +95,7 @@ export const projects: Project[] = [
     challenge: "Telemetry is useful only when bad rows do not silently disappear. The analyzer keeps valid events flowing, reports the exact malformed line and offers strict mode for pipelines where data quality must stop the build.",
     github: "https://github.com/Make4T/python-telemetry-analyzer",
     featured: true,
+    highlight: true,
   },
   {
     title: "SQL Game Telemetry Lab",
@@ -107,6 +110,7 @@ export const projects: Project[] = [
     challenge: "Gameplay telemetry needs both flexible event metadata and reliable relationships. The schema keeps core entities relational, stores event-specific details in JSONB and validates the full database through an automated smoke test.",
     github: "https://github.com/Make4T/sql-game-telemetry-lab",
     featured: true,
+    highlight: true,
   },
   {
     title: "Python Config Validator",
@@ -123,7 +127,6 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    // Arduino Uno -lopputyö: PDF-esitys ja kytkentäkaavio ovat public-kansiossa.
     // C#/.NET API sample: repository includes the implementation and automated tests.
     title: "Game Session API",
     category: "C# / .NET Full Stack Development",
@@ -168,6 +171,7 @@ export const projects: Project[] = [
     challenge: "A usable multiplayer lobby needs client-side clarity and server-side rules. The client presents live lobby state while the API owns validation, persistence, player capacity and the transition from an open lobby to an in-progress session.",
     github: "https://github.com/Make4T/game-session-hub",
     featured: true,
+    highlight: true,
   },
   {
     title: "Arduino Uno Temperature Meter",

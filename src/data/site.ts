@@ -3,8 +3,8 @@
 // Jätä kentän arvoksi "" jos linkkiä ei vielä ole. Sivusto näyttää silloin
 // painikkeen "coming soon" -tilassa eikä vie kävijää rikkinäiselle sivulle.
 export const site = {
-  name: "[Markus Turunen]", // Sivustolla näkyvä nimi.
-    initials: "MT", // Logon kaksi kirjainta, esimerkiksi "MT".
+  name: "Markus Turunen", // Sivustolla näkyvä nimi.
+  initials: "MT", // Logon kaksi kirjainta, esimerkiksi "MT".
   github: "https://github.com/Make4T", // Julkinen GitHub-profiili.
   linkedin: "https://www.linkedin.com/in/markus-turunen-83b8b3260/", // Julkinen LinkedIn-profiili.
   email: "", // Esim. "etunimi.sukunimi@email.com"

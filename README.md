@@ -1,49 +1,39 @@
-# portfolio
-MakesPortfolio
+# Markus Turunen — Software Engineer Portfolio
 
-## Muokkausopas
+**Live site:** https://make4t.github.io/portfolio/
 
-Sivuston tekstit on erotettu mahdollisimman pitkälle käyttöliittymästä. Näitä
-tiedostoja voi muokata tavallisella tekstieditorilla, esimerkiksi VS Codella.
+![Portfolio preview](public/images/social-card.png)
 
-| Mitä haluat muuttaa? | Tiedosto | Muokattava kohta |
+Personal portfolio of Markus Turunen, ICT Engineer (B.Eng., Kajaani University of Applied Sciences).
+It collects my work across data tooling, databases, full stack services, multiplayer systems,
+game development and embedded hardware, with links to the source code of each project.
+
+## Highlighted projects
+
+| Project | Stack | Repository |
 | --- | --- | --- |
-| Nimi, logo, GitHub, LinkedIn, sähköposti, CV ja opinnäytetyölinkki | `src/data/site.ts` | `site` |
-| Ylävalikon otsikot | `src/data/site.ts` | `navigation` |
-| Projektit, kuvaukset, teknologiat, case studyt ja linkit | `src/data/projects.ts` | `projects` |
-| Projektikuvat | `public/images/projects/` | Lisää kuva ja vaihda projektin `image`-polku |
-| Osaamisalueet | `src/data/skills.ts` | `skillCategories` |
-| Työkokemus ja roolit | `src/data/experience.ts` | `experience` |
-| Hero-otsikko, esittely ja teknologiakorit | `src/components/Hero.tsx` | `tech` ja JSX-tekstit |
-| About Me -tekstit ja erikoistumiskortit | `src/components/About.tsx` | `specialties` ja JSX-tekstit |
-| Engineering Philosophy -kortit | `src/components/Philosophy.tsx` | `principles` |
-| Opinnäytetyön tekstit | `src/components/Thesis.tsx` | JSX-tekstit |
-| Koulutus | `src/components/Education.tsx` | JSX-tekstit |
-| Yhteysosion otsikko | `src/components/Contact.tsx` | JSX-tekstit |
-| Värit, fontit, välit ja responsiivisuus | `src/styles/global.css` | `:root` ja media queryt |
-| Google-hakutulos- ja jakamistekstit | `index.html` | `title`, `description` ja `og:`-metatiedot |
-| GitHub Pages -julkaisu | `.github/workflows/deploy.yml` | Muuta vain tarvittaessa |
+| SQL Game Telemetry Lab | PostgreSQL, SQL, JSONB, Docker Compose, GitHub Actions | [sql-game-telemetry-lab](https://github.com/Make4T/sql-game-telemetry-lab) |
+| Python Telemetry Analyzer | Python, pytest, Ruff, GitHub Actions | [python-telemetry-analyzer](https://github.com/Make4T/python-telemetry-analyzer) |
+| Game Session Hub | React, TypeScript, ASP.NET Core, EF Core, SQLite, Docker | [game-session-hub](https://github.com/Make4T/game-session-hub) |
+| Thalassophobia | Unreal Engine 5, C++, multiplayer replication | [Steam](https://store.steampowered.com/app/2507690/Thalassophobia/) |
 
-### Uuden projektin lisääminen
+More projects (Unreal Engine, Unity, .NET, TypeScript, Python, embedded C and OpenGL) are listed on the
+[live site](https://make4t.github.io/portfolio/#projects) and on my [GitHub profile](https://github.com/Make4T).
 
-Kopioi `src/data/projects.ts`-tiedostosta jokin olemassa oleva `{ ... }`-lohko,
-liitä se `projects`-listaan ja muuta sen tekstit. Lisää kuvatiedosto kansioon
-`public/images/projects/`. Jos projektilla on julkinen repository tai demo,
-poista `github`- tai `demo`-rivin alusta `//` ja lisää osoite.
+## About this site
 
-### Muutosten testaaminen ja julkaiseminen
+- React 19 + TypeScript, built with Vite
+- Content is kept in typed data files (`src/data/`), separate from the UI components
+- Responsive layout, keyboard navigation and reduced-motion support
+- Deployed to GitHub Pages by a GitHub Actions workflow on every push to `main`
 
-Projektikansiossa:
-
-```powershell
-npm run dev
+```bash
+npm install
+npm run dev     # local development server
+npm run build   # type-check and production build
 ```
 
-Sivusto avautuu terminaalin näyttämään `localhost`-osoitteeseen. Kun muutos on
-valmis, julkaise se GitHub Pagesiin:
+## Contact
 
-```powershell
-git add .
-git commit -m "Update portfolio content"
-git push
-```
+- LinkedIn: https://www.linkedin.com/in/markus-turunen-83b8b3260/
+- CV: [Markus_Turunen_Resume_2026.pdf](public/documents/Markus_Turunen_Resume_2026.pdf)

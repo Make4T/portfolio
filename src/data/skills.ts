@@ -1,15 +1,17 @@
 // OSAAMISEN KATEGORIAT
 // Muokkaa taitojen otsikoita ja listoja tästä. Prosenttipalkkeja ei käytetä.
+// Lisää vain taitoja, joille löytyy näyttö projekteista, työstä tai opinnoista.
 export interface SkillCategory {
   title: string;
   skills: string[];
 }
 
 export const skillCategories: SkillCategory[] = [
-  { title: "Programming", skills: ["C++", "C#", "Blueprints", "TypeScript"] },
-  { title: "Game Engines", skills: ["Unreal Engine 5", "Unity"] },
+  { title: "Languages", skills: ["C++", "C#", "Python", "TypeScript", "SQL", "C (embedded)", "Blueprints"] },
+  { title: "Data & Databases", skills: ["PostgreSQL", "SQLite", "Relational modeling", "JSONB", "Entity Framework Core", "Telemetry analytics", "JSON / CSV pipelines"] },
+  { title: "Web & Backend", skills: ["ASP.NET Core", "REST APIs", "React", "Vite", "xUnit", "pytest"] },
+  { title: "Game Engines", skills: ["Unreal Engine 5", "Gameplay Ability System", "UMG", "Animation Blueprints", "Enhanced Input", "Unity 6"] },
   { title: "Multiplayer", skills: ["Replication", "RPC", "Authority", "Client / Server", "PlayerState", "GameState", "Mirror", "Steam", "EOS"] },
-  { title: "Unreal Engine", skills: ["Gameplay Ability System", "UMG", "Animation Blueprints", "Enhanced Input", "Gameplay Framework", "Components"] },
-  { title: "Graphics", skills: ["OpenGL", "GLM", "GLFW", "GLAD", "Assimp", "Real-Time Rendering"] },
-  { title: "Development Tools", skills: ["Git", "GitHub", "Visual Studio", "VS Code", "CMake", "Trello", "HacknPlan"] },
+  { title: "Graphics & Embedded", skills: ["OpenGL", "GLM", "GLFW", "Assimp", "Bullet3", "Arduino", "AVR / ATmega328P"] },
+  { title: "DevOps & Tools", skills: ["Git", "GitHub Actions", "Docker Compose", "Ruff", "Visual Studio", "VS Code", "CMake", "Trello", "HacknPlan"] },
 ];

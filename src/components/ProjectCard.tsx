@@ -1,14 +1,14 @@
 import { ArrowUpRight, FileText, Gamepad2, GitBranch } from "lucide-react";
 import type { Project } from "../data/projects";
 
-interface ProjectCardProps { project: Project; index: number }
+interface ProjectCardProps { project: Project; index: number; compact?: boolean }
 
-export function ProjectCard({ project, index }: ProjectCardProps) {
+export function ProjectCard({ project, index, compact = false }: ProjectCardProps) {
   return (
-    <article className={`project-card ${index % 2 ? "reverse" : ""}`}>
+    <article className={`project-card ${compact ? "compact" : index % 2 ? "reverse" : ""}`}>
       <div className="project-visual"><img src={project.image} alt={project.imageAlt} loading="lazy" /></div>
       <div className="project-content">
-        <div className="project-index">0{index + 1}</div>
+        {!compact && <div className="project-index">{String(index + 1).padStart(2, "0")}</div>}
         <p className="project-category">{project.category}</p>
         <h3>{project.title}</h3>
         <p className="project-role">{project.role}</p>
