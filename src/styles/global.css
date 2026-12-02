@@ -163,6 +163,7 @@ summary::-webkit-details-marker { display: none; }
 .timeline-item { position: relative; padding: 0 0 74px 56px; }
 .timeline-item:last-child { padding-bottom: 0; }
 .timeline-marker { position: absolute; top: 5px; left: 3px; width: 11px; height: 11px; border: 2px solid var(--accent); border-radius: 50%; background: var(--bg); box-shadow: 0 0 0 7px rgba(75,215,232,.06); }
+.timeline-period { margin-bottom: 6px; color: var(--accent); font-family: var(--mono, monospace); font-size: .76rem; letter-spacing: .08em; text-transform: uppercase; }
 .timeline-item h3 { margin-bottom: 8px; font-size: 1.65rem; }
 .role-list { color: var(--accent); font: 500 .74rem var(--mono); }
 .timeline-item ul { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 24px 0 0; padding: 0; list-style: none; }
