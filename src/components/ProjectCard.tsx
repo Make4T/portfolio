@@ -1,4 +1,4 @@
-import { ArrowUpRight, FileText, Gamepad2, GitBranch } from "lucide-react";
+import { ArrowUpRight, Download, FileText, Gamepad2, GitBranch } from "lucide-react";
 import type { Project } from "../data/projects";
 
 interface ProjectCardProps { project: Project; index: number; compact?: boolean }
@@ -23,8 +23,9 @@ export function ProjectCard({ project, index, compact = false }: ProjectCardProp
             <p>{project.challenge}</p>
           </div>
         </details>
-        {(project.github || project.demo || project.steam || project.document) && <div className="project-links">
+        {(project.github || project.demo || project.download || project.steam || project.document) && <div className="project-links">
           {project.github && <a href={project.github} target="_blank" rel="noreferrer"><GitBranch size={16} /> GitHub</a>}
+          {project.download && <a href={project.download} target="_blank" rel="noreferrer"><Download size={16} /> {project.downloadLabel ?? "Download"}</a>}
           {project.demo && <a href={project.demo} target="_blank" rel="noreferrer"><ArrowUpRight size={16} /> {project.demoLabel ?? "Demo"}</a>}
           {project.steam && <a href={project.steam} target="_blank" rel="noreferrer"><Gamepad2 size={16} /> Steam</a>}
           {project.document && <a href={project.document} target="_blank" rel="noreferrer"><FileText size={16} /> Presentation (PDF)</a>}
