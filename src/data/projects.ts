@@ -72,8 +72,6 @@ export const projects: Project[] = [
     challenge: "Combat, abilities and traversal all want to control the same character. A central state coordinator answers every action request from one permission table, and only the active movement driver may move the character, which an automated test enforces. A virtual-input bot then plays the whole level route in every build to catch regressions.",
     demo: "https://www.youtube.com/watch?v=oqzDVu1R1xI", // Alkuperäisen UE-version demotraileri (2022).
     demoLabel: "Original 2022 UE trailer",
-    download: "https://github.com/Make4T/portfolio/releases/download/poem-forest-demo-v0.1/POEM_ForestDemo_Win64.zip", // Forest-demo, Windows 64-bit.
-    downloadLabel: "Combat & movement demo (Windows, 62 MB)",
     featured: true,
   },
   {
