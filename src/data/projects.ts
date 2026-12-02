@@ -120,6 +120,22 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    // Paikallinen kopio: python-churn-predictor portfolio-kansion vieressä (julkinen repo).
+    title: "Player Churn Predictor",
+    category: "Python / Machine Learning",
+    area: "Data & Tooling",
+    role: "Data & ML Engineer",
+    description: "A complete machine-learning workflow that predicts which players will stop playing, using only their first two weeks of session telemetry. It compares a baseline, logistic regression and gradient boosting, chooses a decision threshold from training data and reports held-out results with charts and a model card.",
+    technologies: ["Python", "scikit-learn", "pandas", "NumPy", "matplotlib", "pytest", "GitHub Actions"],
+    image: "./images/projects/python-churn-predictor.png",
+    imageAlt: "Churn report showing 4,687 players, a 16.1% churn rate, test ROC AUC 0.826, a model comparison table and ROC, feature importance and churn-by-activity charts",
+    systems: ["Seeded session telemetry simulation where churn emerges from behaviour", "Separate feature and label time windows with a leakage test", "5-fold cross-validated model comparison against a baseline", "F1-based threshold chosen from out-of-fold predictions", "Held-out ROC AUC 0.826, 71% recall on churners", "Permutation feature importance", "HTML report, metrics JSON and model card", "train / predict CLI, 11 tests and CI on Python 3.10 and 3.12"],
+    challenge: "Churn models look great when future behaviour leaks into the features. Features come only from days 0-13 and labels only from days 14-27, a test proves that later sessions never change a feature, and the test split is used once, after the model and threshold were chosen from training data.",
+    github: "https://github.com/Make4T/python-churn-predictor",
+    featured: true,
+    highlight: true,
+  },
+  {
     title: "Python Telemetry Analyzer",
     category: "Python Data Tooling / Telemetry",
     area: "Data & Tooling",

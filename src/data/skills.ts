@@ -8,7 +8,7 @@ export interface SkillCategory {
 
 export const skillCategories: SkillCategory[] = [
   { title: "Languages", skills: ["C++", "C#", "Python", "TypeScript", "SQL", "C (embedded)", "Blueprints"] },
-  { title: "Data & Databases", skills: ["PostgreSQL", "SQLite", "Relational modeling", "JSONB", "Entity Framework Core", "Telemetry analytics", "JSON / CSV pipelines"] },
+  { title: "Data, Databases & ML", skills: ["PostgreSQL", "SQLite", "Relational modeling", "JSONB", "Entity Framework Core", "pandas", "scikit-learn", "Model evaluation", "Telemetry analytics", "JSON / CSV pipelines"] },
   { title: "Web & Backend", skills: ["ASP.NET Core", "REST APIs", "React", "Vite", "xUnit", "pytest"] },
   { title: "Game Engines", skills: ["Unreal Engine 5", "Gameplay Ability System", "UMG", "Animation Blueprints", "Enhanced Input", "Unity 6"] },
   { title: "Multiplayer", skills: ["Replication", "RPC", "Authority", "Client / Server", "PlayerState", "GameState", "Mirror", "Steam", "EOS"] },
