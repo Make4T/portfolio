@@ -56,6 +56,21 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    // KAMK kevät 2023 tiimiprojekti (Q:\UNREAL ENGINE PROJEKTIT\tiimi1\BattlegroundVRGame), repo on koulun GitLabissa.
+    title: "Dystopic Creature Shooter VR",
+    category: "Unreal Engine 5 / Multiplayer VR Shooter",
+    area: "Game Development",
+    role: "Lead VR & Gameplay Programmer (team project)",
+    description: "A multiplayer VR arena shooter built by a student team in Unreal Engine 5. VR players fight creatures with physically grabbed weapons, and PC players can join the same session. I was the team's most active contributor and built the core VR player, weapon and menu systems.",
+    technologies: ["Unreal Engine 5", "Blueprints", "OpenXR / SteamVR", "Replication", "IK Rig", "UMG", "Git"],
+    image: "./images/projects/vr-dystopic-creature-shooter.webp",
+    imageAlt: "Looping VR gameplay clip showing a player grabbing a blue blaster with VR hands and shooting creatures between shipping containers",
+    systems: ["VR pawn with hand animation, teleport and smooth locomotion", "Hand-snap grab component and two-handed weapons", "Magazine, ammo and reload system", "Force-pull (\"Jedi pull\") weapon pickup", "Score, win and loss conditions", "VR and PC menu, options and settings save system", "Multicast weapon attach and animation events", "Steam session join map and VR/PC IK rigs"],
+    challenge: "VR and PC players had to share one multiplayer session. VR hand and weapon motion is local to each headset, so weapon attachment and animation changes are sent as multicast events, while separate VR and PC pawns share the same game mode, score logic and menus.",
+    demo: "https://www.youtube.com/watch?v=_mIR9sOxiI8",
+    featured: true,
+  },
+  {
     title: "UE Multiplayer Interaction Lab",
     category: "Unreal Engine 5.8 / Multiplayer Replication",
     area: "Game Development",
