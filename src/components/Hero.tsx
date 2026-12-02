@@ -2,7 +2,7 @@ import { ArrowDownRight, GitBranch, Terminal } from "lucide-react";
 import { site } from "../data/site";
 
 // HERO-OSIO: muuta pääotsikko, esittelyteksti ja teknologiakorit tässä tiedostossa.
-const tech = ["C++", "Unreal Engine 5", "C#", "Unity", "Multiplayer", "GAS"];
+const tech = ["C++", "C#", "Python", "SQL / PostgreSQL", "TypeScript / React", "ASP.NET Core", "Unreal Engine 5", "Unity"];
 
 export function Hero() {
   return (
@@ -11,8 +11,8 @@ export function Hero() {
         <div className="hero-copy">
           <p className="status"><span /> Available for engineering opportunities</p>
           <p className="hero-name">{site.name}</p>
-          <h1>Software Engineer<br /><span>specialized in game engine technology.</span></h1>
-          <p className="hero-intro">ICT Engineer building gameplay systems, multiplayer architecture and real-time applications with Unreal Engine, Unity, C++ and C#.</p>
+          <h1>Software Engineer<br /><span>for data, backend and real&#8209;time systems.</span></h1>
+          <p className="hero-intro">ICT Engineer working with C++, C#, Python, SQL and TypeScript, from databases and REST APIs to tested tooling and multiplayer game systems.</p>
           <div className="button-row">
             <a className="button primary" href="#projects">View projects <ArrowDownRight size={18} aria-hidden="true" /></a>
             <a className="button secondary" href={site.github || "#contact"} target={site.github ? "_blank" : undefined} rel={site.github ? "noreferrer" : undefined}><GitBranch size={18} aria-hidden="true" /> GitHub</a>
@@ -24,8 +24,8 @@ export function Hero() {
           <div className="console-body">
             <Terminal size={30} aria-hidden="true" />
             <p><b>role</b> <span>Software Engineer</span></p>
-            <p><b>focus</b> <span>Game Engine &amp; Gameplay</span></p>
-            <p><b>systems</b> <span>Multiplayer / Real-Time</span></p>
+            <p><b>focus</b> <span>Data / Backend / Real-Time</span></p>
+            <p><b>quality</b> <span>Tests / CI / Documentation</span></p>
             <div className="signal" aria-hidden="true"><i /><i /><i /><i /><i /></div>
           </div>
         </div>
